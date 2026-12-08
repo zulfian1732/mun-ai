@@ -1,5 +1,7 @@
 # MUN-AI
 
+> The source code is hosted here on [GitLab](https://gitlab.com/zulfian1732/mun-ai).    
+
 Ask plain-language questions about tabular data using an LLM. Designed with data privacy in mind, only the column names of your file are sent to the LLM, as a reference for matching your question. Your actual data (values and rows) stays completely local.
 
 > **Personal experiment, still a prototype.** It is tested on a small set of datasets and questions. Expect rough edges, and review the results yourself (see [Known limitations](#️-known-limitations)).
