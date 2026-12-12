@@ -289,6 +289,22 @@ Recorded runs on several datasets are on my [YouTube channel](https://www.youtub
 
 ---
 
+## 🎤 Talks
+
+- **From Messy CSV to Natural-Language Insights: A Data-Sovereign Analysis Pipeline**, PyData Global 2026 (9 December 2026). [Slides](https://github.com/zulfian1732/conference-talks/tree/89fea2d2cb38581adfb8b76773c384e63685ba4f/pydata-global-2026)
+
+---
+
+## 💬 Feedback
+
+This is an early prototype, and feedback helps a lot. Please open an issue: [Feedback wanted](https://gitlab.com/zulfian1732/mun-ai/-/work_items/1). Useful things to tell me:
+  
+  - What kind of data do you work with, and what questions do you typically ask?
+  - Are there common analysis questions that MUN-AI doesn't support yet?
+  - What did you try, and where did it fail or confuse you?
+  
+---
+
 ## 📄 License
 
 See [LICENSE](LICENSE).
