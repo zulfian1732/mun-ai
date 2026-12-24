@@ -1,4 +1,5 @@
 # MUN-AI
+[![version](https://img.shields.io/gitlab/v/tag/zulfian1732/mun-ai?label=version&labelColor=5e5c64&color=3584e4)](https://gitlab.com/zulfian1732/mun-ai/-/tags)
 
 > The source code is hosted here on [GitLab](https://gitlab.com/zulfian1732/mun-ai).    
 
@@ -12,9 +13,8 @@ Ask plain-language questions about tabular data using an LLM. Designed with data
 
 ---
 
-## 🚀 Version
-**0.1.0**
-For detailed changes, see the [CHANGELOG](CHANGELOG.md).
+## 🚀 Changelog
+See [CHANGELOG (GitLab)](https://gitlab.com/zulfian1732/mun-ai/-/blob/main/CHANGELOG.md) for the latest version and detailed release notes.
 
 ---
 
@@ -24,7 +24,7 @@ For detailed changes, see the [CHANGELOG](CHANGELOG.md).
 <summary><b>1. Chart Result</b> — Static chart visualization for analytical intents</summary>
 <br>
 <p align="center">
-<img src="screenshots/1-chart-result.png" width="800" alt="Chart Result"/>
+<img src="https://gitlab.com/zulfian1732/mun-ai/-/raw/5bb0e9deda2d941e36e1ba9ee53403843d8cf5fe/screenshots/1-chart-result.png" width="800" alt="Chart Result"/>
 <br>
 <em>Static chart output generated for trend, comparison, correlation, or distribution intents.</em>
 </p>
@@ -34,7 +34,7 @@ For detailed changes, see the [CHANGELOG](CHANGELOG.md).
 <summary><b>2. Table Result</b> — Tabular output for summary and filtering</summary>
 <br>
 <p align="center">
-<img src="screenshots/2-table-result.png" width="800" alt="Table Result"/>
+<img src="https://gitlab.com/zulfian1732/mun-ai/-/raw/5bb0e9deda2d941e36e1ba9ee53403843d8cf5fe/screenshots/2-table-result.png" width="800" alt="Table Result"/>
 <br>
 <em>Structured data table generated for summary or filtering query intents.</em>
 </p>
@@ -44,7 +44,7 @@ For detailed changes, see the [CHANGELOG](CHANGELOG.md).
 <summary><b>3. Dataset Preview</b> — Random 10-row sample across all columns</summary>
 <br>
 <p align="center">
-<img src="screenshots/3-dataset-preview.png" width="800" alt="Dataset Preview"/>
+<img src="https://gitlab.com/zulfian1732/mun-ai/-/raw/5bb0e9deda2d941e36e1ba9ee53403843d8cf5fe/screenshots/3-dataset-preview.png" width="800" alt="Dataset Preview"/>
 <br>
 <em>Tabular dataset preview displaying 10 random rows across all columns.</em>
 </p>
@@ -54,7 +54,7 @@ For detailed changes, see the [CHANGELOG](CHANGELOG.md).
 <summary><b>4. Data Quality</b> — Column-level profiling and quality metrics</summary>
 <br>
 <p align="center">
-<img src="screenshots/4-data-quality.png" width="800" alt="Data Quality"/>
+<img src="https://gitlab.com/zulfian1732/mun-ai/-/raw/5bb0e9deda2d941e36e1ba9ee53403843d8cf5fe/screenshots/4-data-quality.png" width="800" alt="Data Quality"/>
 <br>
 <em>Data quality overview showing data types and completeness metrics across all columns.</em>
 </p>
@@ -64,7 +64,7 @@ For detailed changes, see the [CHANGELOG](CHANGELOG.md).
 <summary><b>5. Execution Logs</b> — Real-time status and query execution timing</summary>
 <br>
 <p align="center">
-<img src="screenshots/5-logs.png" width="800" alt="Execution Logs"/>
+<img src="https://gitlab.com/zulfian1732/mun-ai/-/blob/5bb0e9deda2d941e36e1ba9ee53403843d8cf5fe/screenshots/5-logs.png" width="800" alt="Execution Logs"/>
 <br>
 <em>Real-time status logs tracking file operations, query execution duration, and completion status.</em>
 </p>
@@ -74,7 +74,7 @@ For detailed changes, see the [CHANGELOG](CHANGELOG.md).
 <summary><b>6. Setup LLM</b> — Provider configuration for Ollama and OpenAI-compatible APIs</summary>
 <br>
 <p align="center">
-<img src="screenshots/6-setup-llm.png" width="800" alt="Setup LLM"/>
+<img src="https://gitlab.com/zulfian1732/mun-ai/-/raw/5bb0e9deda2d941e36e1ba9ee53403843d8cf5fe/screenshots/6-setup-llm.png" width="800" alt="Setup LLM"/>
 <br>
 <em>LLM provider setup supporting local Ollama models and OpenAI-compatible endpoints.</em>
 </p>
