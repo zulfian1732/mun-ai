@@ -1,13 +1,11 @@
 # MUN-AI
 [![version](https://img.shields.io/gitlab/v/tag/zulfian1732/mun-ai?label=version&labelColor=5e5c64&color=3584e4)](https://gitlab.com/zulfian1732/mun-ai/-/tags)
 
-> The source code is hosted here on [GitLab](https://gitlab.com/zulfian1732/mun-ai).    
-
 Ask plain-language questions about tabular data using an LLM. Designed with data privacy in mind, only the column names of your file are sent to the LLM, as a reference for matching your question. Your actual data (values and rows) stays completely local.
 
-> **Personal experiment, still a prototype.** It is tested on a small set of datasets and questions. Expect rough edges, and review the results yourself (see [Known limitations](#️-known-limitations)).
+> **Repository Note:** This GitHub repository is a mirror. The primary source of truth is hosted on [GitLab](https://gitlab.com/zulfian1732/mun-ai), where all active development and issues are managed.
 
-> **Repository Note:** This GitLab repository is the primary source of truth. A mirror is available on [GitHub](https://github.com/zulfian1732/mun-ai), though all active development and issues are managed here.
+> **Personal experiment, still a prototype.** It is tested on a small set of datasets and questions. Expect rough edges, and review the results yourself (see [Known limitations](#️-known-limitations)).
 
 > **Related project:** [Munquet](https://gitlab.com/zulfian1732/munquet), a desktop tool (on Flathub) that converts CSV/TSV files to Parquet.
 
